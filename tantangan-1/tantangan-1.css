@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: red;
+    padding: 25px 15px;
+}
+
+#sma {
+    background-color: aqua;
+    padding: 12px;
+    border-radius: 10px;
+
+}
+
+
+.main-container ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    padding: 15px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: 10px;
+}
+

@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:"poppins" Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg, #26667F, #DDF4E7);
+    height: 100vh;
+    color: #333;
+}
+h1 {
+    text-align: center;
+    margin-block: 20px;
+
+}
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse ;
+    border: 1px solid #ddd;
+    text-align: center;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.390);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th,td {
+    padding: 10px;
+    border: 1px solid white;
+}
+th{
+    background-color: #26667F;
+    text-transform: uppercase;
+}
+tr:nth-child(even){
+    background-color: #35738c;
+}
+tr:nth-child(even):hover{
+    background-color: #7dbfd8;
+    transition: 0.5s;
+}
+tr:nth-child(odd):hover{
+    background-color: #9bbfce;
+    transition: 0.5s;
+}

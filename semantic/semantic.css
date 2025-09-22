@@ -21,15 +21,12 @@ header {
   padding: 15px 30px;
 }
 
-header h1 {
-  margin: 0;
-}
 
 header nav a {
   color: white;
   text-decoration: none;
   margin-left: 20px;
-  font-weight: normal;
+  font-weight: 100;
 }
 
 header nav a:hover {
@@ -55,7 +52,7 @@ section {
   background: white;
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
 }
 
 section h2 {
@@ -95,7 +92,7 @@ aside {
   background: #f1f5f9;
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
 }
 
 .profile-mini {
